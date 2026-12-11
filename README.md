@@ -136,7 +136,7 @@ Before you begin, ensure you have the following installed:
 ### Step 1: Clone the Repository
 Clone the project to your local machine:
 ```bash
-git clone https://github.com/Arun0041/KaamSetu.git
+git clone https://github.com/mkaifiqbal/KaamSetu.git
 cd KaamSetu
 ```
 
